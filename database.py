@@ -1,9 +1,9 @@
 import mysql.connector
 
 connection = mysql.connector.connect(
-    host="localhost",
+    host="host",
     user="root",
-    password="S@niy@Sk123",
+    password="1122222",
     database="student_management"
 )
 
